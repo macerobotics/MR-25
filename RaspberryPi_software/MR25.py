@@ -4,8 +4,8 @@
 #  Python API
 #  This library is used for the MR-25 robot.
 #  http://www.macerobotics.com
-#  Date : 10/03/2026
-#  Version : 0.79
+#  Date : 08/12/2026
+#  Version : 0.8
 #
 #  Modif :
 #  15/02/26 : suppression des print sur ledRGB
